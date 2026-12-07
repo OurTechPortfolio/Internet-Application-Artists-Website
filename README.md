@@ -1,4 +1,4 @@
-# Virtual Art Gallery
+# Virtual Art Gallery 
 
 ## 1. Project Title
 
